@@ -1,0 +1,16 @@
+*
+!.github/workflows/render.yml
+!src/**
+!package.json
+!package-lock.json
+!tsconfig.json
+!render-chunk.mjs
+!.gitignore
+*.env
+*.mp3
+*.wav
+*.pdf
+*.pptx
+*.docx
+out/
+node_modules/
