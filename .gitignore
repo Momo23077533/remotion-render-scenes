@@ -5,6 +5,7 @@
 !package-lock.json
 !tsconfig.json
 !render-chunk.mjs
+!chunks.json
 !.gitignore
 *.env
 *.mp3
